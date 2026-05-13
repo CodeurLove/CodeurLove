@@ -16,7 +16,7 @@ Passionné par la recherche théorique et les innovations technologiques, je me 
 ### 🚀 Projets en cours
 
 *   **Social Commerce :** Développement d'une plateforme innovante permettant aux créateurs de gérer des boutiques numériques via du contenu vidéo.
-*   **studentLife** : Projet de digitalisation et de centralisation de la vie de campus à l'UCAO. Cette application vise à remplacer les inscriptions papier et les groupes WhatsApp par une structure unifiée permettant la gestion des clubs et l'envoi de notifications[cite: 5]. J'ai notamment travaillé sur les diagrammes UML (cas d'utilisation, séquence, classes) pour assurer une architecture solide[cite: 5].
+*   **studentLife** : Projet de digitalisation et de centralisation de la vie de campus à l'UCAO. Cette application vise à remplacer les inscriptions papier et les groupes WhatsApp par une structure unifiée permettant la gestion des clubs et l'envoi de notifications.
 *   **Ear of People** : Développement d'une plateforme de social commerce innovante dédiée à l'économie des créateurs. Le système permet aux influenceurs de gérer des boutiques numériques et de coordonner la logistique de vente via du contenu vidéo.
 
 ---
